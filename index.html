@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amarante&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Kavoon&family=Leckerli+One&family=Lobster&family=Oswald:wght@200..700&family=Pinyon+Script&family=Playwrite+IE:wght@100..400&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Story+Script&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+    <h1>🔑Strong Password Generator</h1>
+    <br><br>
+    <input type="number" placeholder="length" id="length" max="30" min="5">
+    <br><br>
+    <input type="text" id="password" readonly>
+    <br><br>
+    <button id="generate" onclick="generate()">Generate</button>
+    <button id="copy" onclick="copyPass()">Copy</button>
+    </div>
+
+    <button id="theme-btn" onclick="toggleDark()">🌙 Dark Mode</button>
+    <footer>
+    <p>Designed by <span>Javeria Zia</span></p>
+    </footer>
+
+    
+    <script src="./app.js"></script>
+</body>
+</html>
